@@ -1,0 +1,41 @@
+* {
+    padding: 0;
+    margin:0;
+}
+
+body{
+    background-color: rgb(155, 132, 204);
+}
+
+.texto{
+    width:500px;
+    margin: 0 auto;
+    margin-bottom:30px;
+    margin-top: 15px;
+}
+
+.grupo{
+    width: 200px;
+    margin: 0 auto;
+    margin-top:20px;
+}
+
+
+
+form {
+    border: 2px solid rgb(36, 116, 255);
+    width: 430px;
+    padding: 10px;
+    margin: 0 auto;
+    margin-top: 160px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 8px rgb(0, 0, 0);
+    background-color: rgba(59, 205, 241, 0.613);
+}
+
+input[type="submit"]{
+    width: 60px;
+    height: 30px;
+    margin: 20px 45px;
+    
+}
