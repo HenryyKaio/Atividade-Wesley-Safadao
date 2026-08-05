@@ -21,7 +21,7 @@ function SomaDigitos($numero){
     while ($numero > 0) {
         $digito = $numero % 10; // pega o último dígito
         $soma += $digito;       // soma o dígito
-        $numero = $numero / 10; // remove o último dígito
+        $numero = (int) ($numero / 10); // remove o último dígito
     }
 
     return $soma;
@@ -36,9 +36,8 @@ function Safadometro($dia, $mes, $ano){
 
 }
 
-$safadeza = 100 - Safadometro($dia,$mes,$ano);
 $anjo = Safadometro($dia,$mes,$ano);
+$safadeza = 100 - $anjo;
 
 print("Você é $anjo% anjo e $safadeza% safadeza.");
-
 
